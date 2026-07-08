@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Solstice Trail Co — Gear for the long way round</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="index">
+
+  <nav class="nav" id="siteNav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><span class="dot"></span>Solstice</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#trails" class="nav-link is-active" data-page="index">Trails</a></li>
+        <li><a href="gear.html" class="nav-link">Gear</a></li>
+        <li><a href="#guides" class="nav-link">Guides</a></li>
+        <li><a href="#journal" class="nav-link">Journal</a></li>
+        <li><a href="#join" class="nav-link nav-cta">Join</a></li>
+      </ul>
+
+      <div class="nav-track" id="navTrack">
+        <span class="nav-waypoint" id="navWaypoint"></span>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-inner">
+      <span class="eyebrow">Est. trailhead, 4,120ft</span>
+      <h1>Gear built for the&nbsp;long way round.</h1>
+      <p>Solstice makes lightweight shells, packs, and layers tested on the ridgelines we actually run. No seasonal gimmicks — just kit that earns a place in your bag.</p>
+      <div class="btn-row">
+        <a href="gear.html" class="btn btn-primary">Shop the gear</a>
+        <a href="#guides" class="btn btn-ghost">Read the guides</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="trails">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Waypoints</span>
+        <h2>Three things we obsess over</h2>
+        <p>Every product starts on a trail, not a spreadsheet. Here's what that means in practice.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <span class="num">01 — Weight</span>
+          <h3>Grams matter at mile twenty</h3>
+          <p>We weigh every prototype against the pack it's replacing. If it isn't lighter or meaningfully better, it doesn't ship.</p>
+        </div>
+        <div class="card">
+          <span class="num">02 — Weather</span>
+          <h3>Tested in the conditions you avoid</h3>
+          <p>Sideways rain, alpine wind, four seasons in an afternoon — our test routes are chosen for their bad moods.</p>
+        </div>
+        <div class="card">
+          <span class="num">03 — Repair</span>
+          <h3>Made to be mended, not replaced</h3>
+          <p>Every seam, zip, and buckle is sourced so a local gear shop can fix it in ten years, not just ten weeks.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides" class="section-alt">
+    <div class="container split">
+      <div class="map-frame"></div>
+      <div>
+        <span class="eyebrow">Field guides</span>
+        <h2>Route notes from people who've actually run them</h2>
+        <p style="color:var(--stone); margin-top:14px;">Our guides team logs elevation, water sources, and exit points for every route we recommend — written the week they ran it, not pulled from an old map.</p>
+        <a href="#journal" class="btn btn-ghost" style="margin-top:24px; display:inline-block;">Browse the journal</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal">
+    <div class="container quote">
+      <p>"Solstice is the only shell I've packed for every trip in the last three years — and the only one I've never had to patch."</p>
+      <span>— Members' trail log, Cascade Traverse</span>
+    </div>
+  </section>
+
+  <section id="join" class="section-alt">
+    <div class="container join">
+      <span class="eyebrow">Join the trailhead</span>
+      <h2 style="margin-top:10px;">New routes and early gear drops, monthly</h2>
+      <form class="join-form" onsubmit="return false;">
+        <input type="email" placeholder="you@trailmail.com" aria-label="Email address" required />
+        <button type="submit">Sign up</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-row">
+      <a href="index.html" class="nav-logo"><span class="dot"></span>Solstice</a>
+      <div class="links">
+        <a href="gear.html">Gear</a>
+        <a href="#guides">Guides</a>
+        <a href="#journal">Journal</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
